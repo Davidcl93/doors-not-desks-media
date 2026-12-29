@@ -1,0 +1,272 @@
+1
+00:00:00,400 --> 00:00:04,551
+Two phrases from the same listing. Perfect for a young family. And, family
+
+2
+00:00:04,551 --> 00:00:08,702
+room. One of them is a problem. The other is just a room.
+
+3
+00:00:09,102 --> 00:00:12,513
+If you ask AI to clean up a listing, it can miss the
+
+4
+00:00:12,513 --> 00:00:14,612
+first one, or delete the second one too.
+
+5
+00:00:15,112 --> 00:00:19,102
+So instead of memorizing a list of banned words, let's use three questions
+
+6
+00:00:19,102 --> 00:00:20,637
+that work on any phrase.
+
+7
+00:00:21,437 --> 00:00:26,364
+This is Doors Not Desks. One real estate task per video, finished with AI.
+
+8
+00:00:26,763 --> 00:00:30,954
+Quick note. The house is fictional, I'm an AI voice, and this isn't
+
+9
+00:00:30,954 --> 00:00:33,533
+legal advice. The sources are in the description.
+
+10
+00:00:34,332 --> 00:00:37,992
+First, what does the rule really say? In the United States, the Fair
+
+11
+00:00:37,992 --> 00:00:40,807
+Housing Act doesn't give you a list of banned words.
+
+12
+00:00:41,307 --> 00:00:46,506
+It covers any housing ad that shows a preference, or a limit, based
+
+13
+00:00:46,506 --> 00:00:50,906
+on race, color, religion, sex, disability, national origin, or having children.
+
+14
+00:00:51,506 --> 00:00:56,939
+And your intention doesn't settle it. Courts ask how an ordinary reader would understand the ad.
+
+15
+00:00:57,439 --> 00:01:00,962
+So the question isn't, did I mean well? It's, who does this sentence
+
+16
+00:01:00,962 --> 00:01:02,046
+seem to be for?
+
+17
+00:01:02,947 --> 00:01:06,129
+Question one. Does it describe a person, or the property?
+
+18
+00:01:06,528 --> 00:01:11,290
+Perfect for a young family. Ideal for empty nesters. Great for singles. These
+
+19
+00:01:11,290 --> 00:01:14,221
+all describe who should live there. Cut them.
+
+20
+00:01:14,721 --> 00:01:20,313
+The housing department's own page gives two blunt examples. No children, and no wheelchairs.
+
+21
+00:01:20,813 --> 00:01:25,026
+Now, the fix isn't a softer adjective. Ask what made you write it.
+
+22
+00:01:25,026 --> 00:01:28,915
+Perfect for a family, because of what? Three bedrooms on one floor.
+
+23
+00:01:29,415 --> 00:01:31,938
+Write that. The reader decides if it suits them.
+
+24
+00:01:32,838 --> 00:01:35,713
+Question two. Is it just a normal description?
+
+25
+00:01:36,114 --> 00:01:41,096
+This is where people go too far. Guidance from nineteen ninety-five says that
+
+26
+00:01:41,096 --> 00:01:46,079
+phrases like family room, great view, quiet streets, and walk-in closets don't break
+
+27
+00:01:46,079 --> 00:01:47,612
+the law by themselves.
+
+28
+00:01:48,112 --> 00:01:51,193
+A family room is a kind of room. You don't need to rename
+
+29
+00:01:51,193 --> 00:01:52,141
+it, to be safe.
+
+30
+00:01:52,641 --> 00:01:57,480
+That guidance is old. Some local groups prefer other words, like primary bedroom.
+
+31
+00:01:57,480 --> 00:02:01,575
+So follow your own MLS and your broker, where they're stricter.
+
+32
+00:02:02,475 --> 00:02:04,338
+Question three. Can you prove it?
+
+33
+00:02:04,739 --> 00:02:09,879
+Safe neighborhood. Top-rated schools. Won't last long. These are claims, and the listing
+
+34
+00:02:09,879 --> 00:02:11,461
+has nothing behind them.
+
+35
+00:02:11,961 --> 00:02:16,643
+The rules on this are still moving. In April twenty twenty-six, the housing
+
+36
+00:02:16,643 --> 00:02:21,325
+department said that agents may share crime and school information, if they do
+
+37
+00:02:21,325 --> 00:02:22,765
+it equally for everyone.
+
+38
+00:02:23,265 --> 00:02:27,230
+But sharing a source with a client isn't the same as an AI
+
+39
+00:02:27,230 --> 00:02:29,061
+writing, safe, because it sounds nice.
+
+40
+00:02:29,561 --> 00:02:32,896
+So name the source and the date, if your broker allows it. Or
+
+41
+00:02:32,896 --> 00:02:35,461
+leave it out, and use a fact you can check.
+
+42
+00:02:36,361 --> 00:02:39,008
+Now let's turn those three questions into a prompt.
+
+43
+00:02:39,408 --> 00:02:43,639
+The job. Review this listing, phrase by phrase. Don't rewrite it yet.
+
+44
+00:02:44,038 --> 00:02:46,444
+The labels. Person, property, or claim.
+
+45
+00:02:46,844 --> 00:02:51,546
+The brake. Don't flag a normal description, only because it contains a word
+
+46
+00:02:51,546 --> 00:02:53,354
+like family, view, or walk.
+
+47
+00:02:53,754 --> 00:02:58,162
+The source. Compare each phrase with my facts. If there's no fact behind
+
+48
+00:02:58,162 --> 00:02:59,518
+it, write, no source.
+
+49
+00:02:59,918 --> 00:03:05,340
+The fix. For each person or claim, offer one replacement from my facts, or say, delete.
+
+50
+00:03:06,240 --> 00:03:09,372
+Here's an example. This is the listing before the review.
+
+51
+00:03:09,771 --> 00:03:13,555
+Perfect for a young family, this home in a safe neighborhood has a
+
+52
+00:03:13,555 --> 00:03:15,592
+bright family room and a great view.
+
+53
+00:03:16,092 --> 00:03:21,664
+Perfect for a young family. That's a person. The replacement is, three bedrooms on one floor.
+
+54
+00:03:22,164 --> 00:03:25,425
+Safe neighborhood. That's a claim, with no source. Delete.
+
+55
+00:03:25,825 --> 00:03:29,602
+Family room, and great view. Those are property. Keep them. But the view
+
+56
+00:03:29,602 --> 00:03:33,669
+needs a fact, so it becomes, a view of the hills, to the west.
+
+57
+00:03:34,068 --> 00:03:37,812
+And here's the result. Shorter, and every phrase points at the house.
+
+58
+00:03:38,711 --> 00:03:43,024
+One more mistake to watch for. You ask, is this listing compliant? And
+
+59
+00:03:43,024 --> 00:03:44,352
+the AI says, yes.
+
+60
+00:03:44,852 --> 00:03:48,948
+Don't rely on that answer. An AI can flag a phrase. It can't
+
+61
+00:03:48,948 --> 00:03:53,045
+approve your ad. And state and local laws can protect more groups than
+
+62
+00:03:53,045 --> 00:03:54,306
+the federal law does.
+
+63
+00:03:54,806 --> 00:03:58,336
+So use it as a first pass. Then a person checks, and your
+
+64
+00:03:58,336 --> 00:03:59,693
+broker has the last word.
+
+65
+00:04:00,593 --> 00:04:05,842
+Here's the method again. Person? Cut it. Property? Keep it. Claim? Prove it, or lose it.
+
+66
+00:04:06,342 --> 00:04:07,997
+Pause here to copy the prompt.
+
+67
+00:04:14,997 --> 00:04:19,850
+Next time, we'll build a closing checklist, so no deadline lives only in your head.
+
+68
+00:04:20,350 --> 00:04:21,896
+Less desk. More doors.
+
