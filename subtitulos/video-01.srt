@@ -1,0 +1,264 @@
+1
+00:00:00,400 --> 00:00:04,943
+This listing description took one fact sheet, one prompt, and one check. Every
+
+2
+00:00:04,943 --> 00:00:08,788
+claim in it traces back to something the agent actually knows.
+
+3
+00:00:09,188 --> 00:00:13,125
+The first draft wasn't like that. It invented details, and it used a
+
+4
+00:00:13,125 --> 00:00:15,548
+phrase that can get an agent in trouble.
+
+5
+00:00:15,948 --> 00:00:19,863
+In the next few minutes, you'll see both drafts, and the simple method
+
+6
+00:00:19,863 --> 00:00:22,873
+that separates them. The free version of Claude is enough.
+
+7
+00:00:23,673 --> 00:00:28,600
+This is Doors Not Desks. One real estate task per video, finished with AI.
+
+8
+00:00:29,001 --> 00:00:33,081
+Quick note. The home in this video is fictional, and I'm an AI
+
+9
+00:00:33,081 --> 00:00:36,847
+voice. The screens are simplified, so the text is easy to read.
+
+10
+00:00:37,648 --> 00:00:43,154
+Meet fourteen Alder Lane. Three bedrooms, two baths, sixteen hundred and forty square
+
+11
+00:00:43,154 --> 00:00:45,273
+feet, built in nineteen eighty-seven.
+
+12
+00:00:45,573 --> 00:00:50,558
+New roof in twenty twenty-three, updated kitchen, fenced yard, and a park nearby.
+
+13
+00:00:51,259 --> 00:00:53,805
+Now, a lot of people would type something like this.
+
+14
+00:00:54,106 --> 00:00:58,940
+Write a listing description for my new listing. Three bed, two bath, updated
+
+15
+00:00:58,940 --> 00:01:04,146
+kitchen, fenced yard, new roof in twenty twenty-three, near Maple Park. Make it sell.
+
+16
+00:01:04,745 --> 00:01:07,989
+Here's an example of the kind of draft that request can produce.
+
+17
+00:01:09,989 --> 00:01:13,666
+It sounds fine. Read it quickly, and you might even post it. So
+
+18
+00:01:13,666 --> 00:01:14,798
+let's read it slowly.
+
+19
+00:01:15,498 --> 00:01:19,203
+Top-rated schools. Nobody mentioned schools. That's invented.
+
+20
+00:01:19,804 --> 00:01:23,325
+Steps from Maple Park. We said near. Near could be half a mile.
+
+21
+00:01:23,924 --> 00:01:29,739
+Brand-new roof. It was replaced in twenty twenty-three. That's a recent roof, not a brand-new one.
+
+22
+00:01:30,438 --> 00:01:35,171
+And this is the serious one. Perfect for growing families, in a safe neighborhood.
+
+23
+00:01:35,671 --> 00:01:40,569
+In the United States, the Fair Housing Act bars housing ads that indicate
+
+24
+00:01:40,569 --> 00:01:45,090
+a preference based on protected characteristics. Having children is one of them.
+
+25
+00:01:45,490 --> 00:01:50,311
+The software doesn't carry that responsibility. The agent who publishes the ad does.
+
+26
+00:01:50,912 --> 00:01:54,775
+The fix is easy to remember. Describe the property, not the people.
+
+27
+00:01:55,775 --> 00:02:00,748
+So, step one. Before you open Claude, write a fact sheet. Only things you can prove.
+
+28
+00:02:01,248 --> 00:02:06,390
+Don't write, updated kitchen. Write what changed, and when. Quartz counters and a
+
+29
+00:02:06,390 --> 00:02:08,764
+gas range, installed in twenty twenty-one.
+
+30
+00:02:09,264 --> 00:02:13,772
+Don't write, near the park. Write, zero point four miles to Maple Park.
+
+31
+00:02:14,272 --> 00:02:18,273
+Then add a line most people skip. Not confirmed. Here, that's the school
+
+32
+00:02:18,273 --> 00:02:20,735
+zone, and the age of the water heater.
+
+33
+00:02:21,135 --> 00:02:23,284
+That line tells Claude what to leave alone.
+
+34
+00:02:24,185 --> 00:02:26,600
+Step two. The prompt. It has four parts.
+
+35
+00:02:27,001 --> 00:02:31,362
+First, the job. Write a listing description under one hundred and twenty words.
+
+36
+00:02:31,763 --> 00:02:35,920
+Second, the source. Use only the facts below. If something is missing, ask
+
+37
+00:02:35,920 --> 00:02:37,519
+me. Don't fill the gap.
+
+38
+00:02:37,919 --> 00:02:42,790
+Third, the limits. Describe the property, not the buyer. Nothing about families, religion,
+
+39
+00:02:42,790 --> 00:02:45,413
+age, or how safe the area is.
+
+40
+00:02:45,812 --> 00:02:50,711
+Fourth, the proof. After the description, list every claim, and the fact it came from.
+
+41
+00:02:51,111 --> 00:02:54,218
+That last part is the one that saves you time, and you'll see
+
+42
+00:02:54,218 --> 00:02:55,175
+why in a second.
+
+43
+00:02:55,574 --> 00:02:57,806
+Paste the fact sheet underneath, and send it.
+
+44
+00:02:58,705 --> 00:02:59,877
+Here's the new draft.
+
+45
+00:03:01,877 --> 00:03:05,731
+It opens with the kitchen, because that's the strongest thing on the sheet.
+
+46
+00:03:05,731 --> 00:03:08,694
+The roof has a date. The park has a distance.
+
+47
+00:03:09,194 --> 00:03:11,139
+And there's nothing about who should live there.
+
+48
+00:03:12,039 --> 00:03:16,323
+Now, step three. The check. Claude listed each claim beside its source.
+
+49
+00:03:16,723 --> 00:03:21,564
+Quartz counters. On the sheet. Roof, twenty twenty-three. On the sheet. Zero point
+
+50
+00:03:21,564 --> 00:03:23,426
+four miles. On the sheet.
+
+51
+00:03:24,026 --> 00:03:27,903
+But look at this one. Morning light in the kitchen. The sheet only
+
+52
+00:03:27,903 --> 00:03:29,395
+says the window faces east.
+
+53
+00:03:29,895 --> 00:03:33,483
+That's a guess. A reasonable one, but still a guess. Maybe there's a
+
+54
+00:03:33,483 --> 00:03:35,691
+tree, or a neighbor's wall, in the way.
+
+55
+00:03:36,191 --> 00:03:40,021
+So you have two options. Go and look, or change it to what
+
+56
+00:03:40,021 --> 00:03:42,377
+you know. An east-facing window over the sink.
+
+57
+00:03:42,877 --> 00:03:45,609
+One small edit, and now every line holds up.
+
+58
+00:03:46,508 --> 00:03:50,302
+And because the facts are clean, you can reuse them. Ask for a
+
+59
+00:03:50,302 --> 00:03:52,344
+short social post, from the same sheet.
+
+60
+00:03:52,844 --> 00:03:56,223
+Same facts, different length. Run the same check each time.
+
+61
+00:03:57,123 --> 00:04:01,335
+So here's the whole method. Fact sheet. Four-part prompt. Claim check.
+
+62
+00:04:01,935 --> 00:04:06,850
+Before you publish, read it once more against your MLS rules, and your
+
+63
+00:04:06,850 --> 00:04:09,497
+broker's policy. This video isn't legal advice.
+
+64
+00:04:10,097 --> 00:04:12,240
+Pause here if you want to copy the prompt.
+
+65
+00:04:17,240 --> 00:04:20,588
+Next time, we will build a free CRM in Google Sheets.
+
+66
+00:04:21,088 --> 00:04:22,634
+Less desk. More doors.
+

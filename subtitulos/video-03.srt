@@ -1,0 +1,312 @@
+1
+00:00:00,400 --> 00:00:04,616
+Four emails. Seven days. Each one gives this buyer a new reason to
+
+2
+00:00:04,616 --> 00:00:07,535
+reply, and none of them says, just checking in.
+
+3
+00:00:07,934 --> 00:00:12,340
+AI can draft all four at once. But look at this line. Another
+
+4
+00:00:12,340 --> 00:00:15,051
+buyer is already interested. Nobody told it that.
+
+5
+00:00:15,451 --> 00:00:20,053
+Let's write the week properly, and catch lines like that before they reach a real person.
+
+6
+00:00:20,853 --> 00:00:25,780
+This is Doors Not Desks. One real estate task per video, finished with AI.
+
+7
+00:00:26,179 --> 00:00:31,069
+Quick note. Jordan and this house are fictional, and I'm an AI voice.
+
+8
+00:00:31,069 --> 00:00:34,079
+The emails are example drafts, on simplified screens.
+
+9
+00:00:34,878 --> 00:00:39,245
+Here's the situation. Jordan filled in a form about fourteen Alder Lane, and
+
+10
+00:00:39,245 --> 00:00:44,283
+asked two things. How old is the roof? And how old is the water heater?
+
+11
+00:00:44,783 --> 00:00:47,841
+You answer once, and hear nothing. What do you send next?
+
+12
+00:00:48,441 --> 00:00:52,733
+The usual answer is, just checking in. The trouble is, that email asks
+
+13
+00:00:52,733 --> 00:00:54,713
+for something, and gives nothing back.
+
+14
+00:00:55,213 --> 00:00:59,552
+So here's the rule for the whole week. One email, one reason to open it.
+
+15
+00:01:00,453 --> 00:01:03,750
+Step one. Write down what you know. Six lines are enough.
+
+16
+00:01:04,150 --> 00:01:07,626
+The name. Where the lead came from. What they asked. The facts you
+
+17
+00:01:07,626 --> 00:01:10,834
+can prove. What you can offer. And what you don't know yet.
+
+18
+00:01:11,334 --> 00:01:15,933
+For Jordan, the roof was replaced in twenty twenty-three. The seller confirmed it.
+
+19
+00:01:16,433 --> 00:01:21,650
+The age of the water heater isn't confirmed. So write that down too. Not confirmed yet.
+
+20
+00:01:22,250 --> 00:01:25,848
+That line matters. A gap you've written down is much harder for AI
+
+21
+00:01:25,848 --> 00:01:27,233
+to fill with a guess.
+
+22
+00:01:28,132 --> 00:01:31,950
+Step two. Give each email a job, before you ask for any writing.
+
+23
+00:01:32,350 --> 00:01:37,227
+Day one, answer the question. Day three, bring the missing fact. Day five,
+
+24
+00:01:37,227 --> 00:01:40,228
+offer an easy choice. Day seven, close politely.
+
+25
+00:01:40,629 --> 00:01:45,686
+The days are only an example. If your clients expect a slower pace, spread them out.
+
+26
+00:01:46,587 --> 00:01:49,132
+Step three. The prompt. It has five parts.
+
+27
+00:01:49,531 --> 00:01:54,458
+The job. Write four follow-up emails to one person, for days one, three,
+
+28
+00:01:54,458 --> 00:01:57,111
+five, and seven. Under seventy words each.
+
+29
+00:01:57,510 --> 00:02:02,189
+The reasons. Paste in the four jobs you just chose. One question per
+
+30
+00:02:02,189 --> 00:02:03,989
+email. No, just checking in.
+
+31
+00:02:04,388 --> 00:02:08,496
+The source. Use only my notes. If a fact is missing, write, need,
+
+32
+00:02:08,496 --> 00:02:10,393
+in brackets, and say what's missing.
+
+33
+00:02:10,793 --> 00:02:15,787
+The limits. Don't mention other buyers, prices, or the market. Don't create urgency.
+
+34
+00:02:16,187 --> 00:02:20,592
+And the proof. After each email, list every claim, and the note it came from.
+
+35
+00:02:21,491 --> 00:02:25,207
+Why so strict? Here's an example of what a loose prompt can give you.
+
+36
+00:02:25,707 --> 00:02:28,455
+It sounds friendly. Now check it against the notes.
+
+37
+00:02:28,955 --> 00:02:32,752
+The water heater is practically new. The notes say, not confirmed.
+
+38
+00:02:33,152 --> 00:02:36,836
+Another buyer is already interested. That isn't in the notes at all.
+
+39
+00:02:37,236 --> 00:02:40,790
+Homes like this don't last. That's pressure, dressed up as a fact.
+
+40
+00:02:41,191 --> 00:02:45,085
+If Jordan finds out that one of those isn't true, the next email
+
+41
+00:02:45,085 --> 00:02:48,379
+doesn't matter. And your name is on it, not the AI's.
+
+42
+00:02:49,280 --> 00:02:51,860
+Now the week, written from the notes. Day one.
+
+43
+00:02:52,360 --> 00:02:56,454
+The roof was replaced in twenty twenty-three. I don't have the water heater's
+
+44
+00:02:56,454 --> 00:03:01,492
+age yet, so I'm asking the seller. Is the age of the systems your main concern?
+
+45
+00:03:02,092 --> 00:03:05,760
+It answers what it can, and admits what it can't. And that gives
+
+46
+00:03:05,760 --> 00:03:07,735
+you an honest reason to write again.
+
+47
+00:03:08,634 --> 00:03:11,794
+Day three. Here, the draft has a hole in it, on purpose.
+
+48
+00:03:12,194 --> 00:03:15,766
+Need, age of the water heater, from the seller. That's what you want
+
+49
+00:03:15,766 --> 00:03:19,063
+to see. It's a job for you, not a sentence to send.
+
+50
+00:03:19,563 --> 00:03:23,128
+Get the answer, fill it in, then send. If you still don't have
+
+51
+00:03:23,128 --> 00:03:25,048
+it, say so. Never send the brackets.
+
+52
+00:03:25,948 --> 00:03:29,547
+Day five. An easy choice. Would you rather see the house in person,
+
+53
+00:03:29,547 --> 00:03:30,931
+or on a video call?
+
+54
+00:03:31,331 --> 00:03:35,800
+Jordan can answer that in two words. Only offer it if you can really do both.
+
+55
+00:03:36,700 --> 00:03:40,571
+Day seven. The polite close. This is my last email about this house.
+
+56
+00:03:40,571 --> 00:03:44,442
+If you're still looking, what matters most to you in the next one?
+
+57
+00:03:44,842 --> 00:03:48,740
+If you say it's the last one, make it the last one. No fake goodbyes.
+
+58
+00:03:49,639 --> 00:03:52,104
+Before you send anything, do three quick checks.
+
+59
+00:03:52,504 --> 00:03:56,348
+One. Match every claim to a note. If there's no note, delete the line.
+
+60
+00:03:56,848 --> 00:04:00,955
+Two. Read it out loud. If you wouldn't say it to Jordan's face, rewrite it.
+
+61
+00:04:01,455 --> 00:04:06,241
+Three. When Jordan replies, stop the sequence. The next email should answer the
+
+62
+00:04:06,241 --> 00:04:07,713
+reply, not the calendar.
+
+63
+00:04:08,614 --> 00:04:12,810
+There are legal rules too. In the United States, a marketing email needs
+
+64
+00:04:12,810 --> 00:04:17,329
+an honest subject line, your postal address, and a clear way to opt out.
+
+65
+00:04:17,829 --> 00:04:21,800
+The Federal Trade Commission says you have to honor an opt out within
+
+66
+00:04:21,800 --> 00:04:25,466
+ten business days. And there's no exception for writing to a business.
+
+67
+00:04:25,966 --> 00:04:30,210
+State rules and your broker's policy may add more. This isn't legal advice,
+
+68
+00:04:30,210 --> 00:04:32,822
+so ask your broker which footer to use.
+
+69
+00:04:33,721 --> 00:04:37,593
+If you built the follow-up sheet from our last video, this fits right in.
+
+70
+00:04:37,992 --> 00:04:41,991
+For this week, set Every to two days. Each time you send an
+
+71
+00:04:41,991 --> 00:04:43,836
+email, change the last contact date.
+
+72
+00:04:44,336 --> 00:04:48,480
+Jordan comes back to your Today tab on day three, day five, and
+
+73
+00:04:48,480 --> 00:04:51,029
+day seven. After that, choose a slower rhythm.
+
+74
+00:04:51,930 --> 00:04:56,290
+Here's the method again. Write the notes. Give each email a job. Set
+
+75
+00:04:56,290 --> 00:04:58,302
+the limits. Then check every claim.
+
+76
+00:04:58,802 --> 00:05:00,459
+Pause here to copy the prompt.
+
+77
+00:05:07,459 --> 00:05:10,915
+Next time, we'll turn one listing into ten social posts.
+
+78
+00:05:11,415 --> 00:05:12,961
+Less desk. More doors.
+

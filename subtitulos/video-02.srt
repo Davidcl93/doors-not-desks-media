@@ -1,0 +1,296 @@
+1
+00:00:00,400 --> 00:00:04,776
+This is a follow-up list that updates itself. Every morning, it shows who
+
+2
+00:00:04,776 --> 00:00:07,469
+to contact, and who you've already kept waiting.
+
+3
+00:00:07,868 --> 00:00:12,025
+It's a Google Sheet, with no subscription. AI can write the formulas for
+
+4
+00:00:12,025 --> 00:00:16,501
+you. But an easy first version has a mistake that would flood this list.
+
+5
+00:00:16,902 --> 00:00:19,304
+Let's build it, find that mistake, and fix it.
+
+6
+00:00:20,105 --> 00:00:25,032
+This is Doors Not Desks. One real estate task per video, finished with AI.
+
+7
+00:00:25,431 --> 00:00:29,740
+Quick note. The contacts in this video are fictional, and I'm an AI
+
+8
+00:00:29,740 --> 00:00:33,716
+voice. The screens are simplified, so the text is easy to read.
+
+9
+00:00:34,517 --> 00:00:38,934
+A CRM sounds like a big system. For an agent working alone, it
+
+10
+00:00:38,934 --> 00:00:42,332
+has to answer one question. Who should I contact today?
+
+11
+00:00:42,832 --> 00:00:46,610
+To answer that, you need four facts about each person. Who they are.
+
+12
+00:00:46,610 --> 00:00:50,389
+What stage they're at. When you last spoke. And how often you want
+
+13
+00:00:50,389 --> 00:00:51,551
+to be in touch.
+
+14
+00:00:51,951 --> 00:00:54,634
+Start with those. You can add more columns later.
+
+15
+00:00:55,433 --> 00:00:59,810
+Step one. Set up the columns. Open a blank Google Sheet, and name
+
+16
+00:00:59,810 --> 00:01:01,156
+the first tab, Contacts.
+
+17
+00:01:01,557 --> 00:01:07,352
+Type these headers in row one. Name. Source. Stage. Last contact. Every, which
+
+18
+00:01:07,352 --> 00:01:11,364
+means how many days between contacts. Next. And Status.
+
+19
+00:01:11,965 --> 00:01:16,278
+You'll type the first five yourself. Next and Status will fill themselves in.
+
+20
+00:01:16,778 --> 00:01:21,214
+For Every, pick a rhythm for each stage. Here, active buyers get seven
+
+21
+00:01:21,214 --> 00:01:24,626
+days, new leads get three, and past clients get ninety.
+
+22
+00:01:25,126 --> 00:01:28,554
+Those numbers are only examples. Use what fits your business.
+
+23
+00:01:29,453 --> 00:01:34,959
+Step two. Ask Claude for the formulas. Describe the sheet exactly, column by column.
+
+24
+00:01:35,358 --> 00:01:39,885
+I have a Google Sheets tab called Contacts. Column D is the last
+
+25
+00:01:39,885 --> 00:01:43,715
+contact date. Column E is the number of days between contacts.
+
+26
+00:01:44,115 --> 00:01:50,102
+In column F, calculate the next contact date. In column G, show Overdue, Today, or Later.
+
+27
+00:01:50,501 --> 00:01:54,521
+Then create a second tab called Today. List only the people who are
+
+28
+00:01:54,521 --> 00:01:56,376
+due, with the oldest date first.
+
+29
+00:01:56,777 --> 00:02:01,123
+And the last line matters. Tell me what each formula does when a row is empty.
+
+30
+00:02:02,022 --> 00:02:06,253
+Here's an example of an easy first version. Next is the last contact
+
+31
+00:02:06,253 --> 00:02:08,205
+date, plus the number of days.
+
+32
+00:02:08,705 --> 00:02:11,114
+Status compares that date with today's date.
+
+33
+00:02:11,614 --> 00:02:16,147
+When the row is full, it works. Let's say today is January twelfth.
+
+34
+00:02:16,147 --> 00:02:20,681
+Maya was last contacted on January second, and she's on a seven-day rhythm.
+
+35
+00:02:21,081 --> 00:02:24,575
+So Next says January ninth, and she's overdue. That's correct.
+
+36
+00:02:25,475 --> 00:02:29,571
+Now watch what happens with a new lead. Jordan just filled in a
+
+37
+00:02:29,571 --> 00:02:32,722
+form. You haven't spoken yet, so Last contact is blank.
+
+38
+00:02:33,222 --> 00:02:38,598
+The sheet says the next contact was in January, nineteen hundred. And Jordan is overdue.
+
+39
+00:02:39,397 --> 00:02:43,512
+That's because the sheet treats a blank date as zero, and its calendar
+
+40
+00:02:43,512 --> 00:02:47,626
+starts at the end of eighteen ninety-nine. The formula did what it was
+
+41
+00:02:47,626 --> 00:02:49,524
+told. Nobody told it about blanks.
+
+42
+00:02:50,025 --> 00:02:54,598
+Copy that down five hundred empty rows, and your call list fills up with nobody.
+
+43
+00:02:55,598 --> 00:03:00,022
+So, answer one question before you ask for the formula. If Last contact
+
+44
+00:03:00,022 --> 00:03:01,723
+is empty, what should happen?
+
+45
+00:03:02,223 --> 00:03:06,013
+For a new lead, the answer is, contact them today. For an empty
+
+46
+00:03:06,013 --> 00:03:07,762
+row, the answer is, show nothing.
+
+47
+00:03:08,262 --> 00:03:12,700
+The new formula checks the name first. No name, stay blank. A name
+
+48
+00:03:12,700 --> 00:03:15,774
+but no date, use today. Otherwise, add the days.
+
+49
+00:03:16,473 --> 00:03:21,818
+Now Jordan shows up as Today, which is exactly right. And the empty rows stay empty.
+
+50
+00:03:22,419 --> 00:03:25,977
+Copy both formulas down the column, and the hard part is done.
+
+51
+00:03:26,877 --> 00:03:31,256
+Step three. The Today tab. This is the only screen you need in the morning.
+
+52
+00:03:31,656 --> 00:03:35,882
+One formula goes in cell A two. It takes everyone whose next date
+
+53
+00:03:35,882 --> 00:03:38,807
+is today or earlier, and puts the oldest first.
+
+54
+00:03:39,608 --> 00:03:43,618
+After you've made the call, go back to Contacts, and change one thing.
+
+55
+00:03:43,618 --> 00:03:44,852
+The last contact date.
+
+56
+00:03:45,352 --> 00:03:48,580
+That person drops off the list, and comes back when it's time.
+
+57
+00:03:49,480 --> 00:03:53,414
+There's one more job for Claude here. Turning messy notes into rows.
+
+58
+00:03:53,814 --> 00:03:57,962
+Say your notes read, met Sam at the open house, wants three beds,
+
+59
+00:03:57,962 --> 00:03:59,239
+call after the holidays.
+
+60
+00:03:59,739 --> 00:04:03,625
+Ask for a table with the same columns, and add one rule. If
+
+61
+00:04:03,625 --> 00:04:06,913
+a date isn't in the notes, leave it blank. Don't estimate.
+
+62
+00:04:07,413 --> 00:04:10,966
+Without that rule, you may get a date that looks right, and isn't.
+
+63
+00:04:10,966 --> 00:04:13,151
+Here, a wrong date means a missed call.
+
+64
+00:04:13,651 --> 00:04:18,629
+And be careful with client data. Use a first name or initials. Leave
+
+65
+00:04:18,629 --> 00:04:23,988
+out phone numbers and financial details. Check your broker's policy before you paste anything.
+
+66
+00:04:24,889 --> 00:04:28,565
+So, is this enough? For one person with a short list, it can be.
+
+67
+00:04:28,966 --> 00:04:32,652
+It won't send texts for you, and it won't log your calls. If
+
+68
+00:04:32,652 --> 00:04:35,488
+you need that, a paid CRM starts to make sense.
+
+69
+00:04:36,389 --> 00:04:42,057
+Here's the method again. Seven columns. Two formulas that handle blanks. One Today tab.
+
+70
+00:04:42,557 --> 00:04:46,433
+Before you trust it, test it with three people. One overdue, one for
+
+71
+00:04:46,433 --> 00:04:48,221
+today, and one with no date.
+
+72
+00:04:48,822 --> 00:04:50,673
+Pause here to copy the formulas.
+
+73
+00:04:57,673 --> 00:05:01,922
+Next time, we'll write a week of follow-up emails, for the people on this list.
+
+74
+00:05:02,422 --> 00:05:03,968
+Less desk. More doors.
+
