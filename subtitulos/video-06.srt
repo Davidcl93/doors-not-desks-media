@@ -1,0 +1,516 @@
+1
+00:00:00,400 --> 00:00:04,661
+This contract has four deadlines. They're on four different pages. And they don't
+
+2
+00:00:04,661 --> 00:00:06,628
+all count days the same way.
+
+3
+00:00:07,027 --> 00:00:10,480
+AI can find them for you in one pass. But if you also
+
+4
+00:00:10,480 --> 00:00:13,932
+let it count the days, or fill in what's missing, you can end
+
+5
+00:00:13,932 --> 00:00:16,588
+up with a date that looks official, and is wrong.
+
+6
+00:00:17,088 --> 00:00:21,057
+So we'll split the work. AI reads. A sheet counts. And you check.
+
+7
+00:00:21,057 --> 00:00:25,943
+Then we'll test it on a second deal, where one of the clocks hasn't even started.
+
+8
+00:00:26,742 --> 00:00:31,670
+This is Doors Not Desks. One real estate task per video, finished with AI.
+
+9
+00:00:32,070 --> 00:00:36,931
+Quick note. Both deals are fictional, I'm an AI voice, and the screens
+
+10
+00:00:36,931 --> 00:00:42,165
+are simplified. This isn't legal advice. Your contract, and your broker, always come first.
+
+11
+00:00:42,966 --> 00:00:47,208
+Let's start with why a normal to-do list isn't enough. A task like,
+
+12
+00:00:47,208 --> 00:00:49,819
+order the inspection, is easy to write down.
+
+13
+00:00:50,319 --> 00:00:54,169
+But a deadline has four parts. What has to happen. Which date it
+
+14
+00:00:54,169 --> 00:00:57,131
+counts from. How many days. And what kind of days.
+
+15
+00:00:57,631 --> 00:01:01,595
+If one of those is missing, you don't have a deadline yet. You have a guess.
+
+16
+00:01:02,095 --> 00:01:05,922
+And there's a fifth thing worth keeping. The page where it says so.
+
+17
+00:01:05,922 --> 00:01:08,572
+When somebody asks, you can answer in ten seconds.
+
+18
+00:01:09,471 --> 00:01:13,284
+Step one. Prepare the text. You don't need to paste the whole contract
+
+19
+00:01:13,284 --> 00:01:14,457
+into an AI tool.
+
+20
+00:01:14,858 --> 00:01:20,138
+Copy only the clauses with dates, days, or conditions. Keep the page numbers.
+
+21
+00:01:20,138 --> 00:01:23,793
+Take out names, signatures, phone numbers, and account numbers.
+
+22
+00:01:24,293 --> 00:01:28,656
+And check your broker's policy first. Some offices don't allow contract text in
+
+23
+00:01:28,656 --> 00:01:33,018
+outside tools at all. If that's yours, you can fill in the same
+
+24
+00:01:33,018 --> 00:01:36,037
+table by hand. The sheet still does the counting.
+
+25
+00:01:36,938 --> 00:01:38,290
+Step two. The prompt.
+
+26
+00:01:38,691 --> 00:01:43,377
+The job. Read this contract text, and list every deadline and every task.
+
+27
+00:01:43,377 --> 00:01:44,819
+Don't calculate any dates.
+
+28
+00:01:45,219 --> 00:01:49,522
+The table. Task. Counts from. Number of days. Calendar or business days. Who
+
+29
+00:01:49,522 --> 00:01:51,177
+does it. And the page.
+
+30
+00:01:51,578 --> 00:01:55,549
+The quote. Under each row, copy the exact words from the contract.
+
+31
+00:01:55,950 --> 00:02:01,713
+The gaps. If the contract doesn't say, write, not stated. Don't add usual, or standard, deadlines.
+
+32
+00:02:02,114 --> 00:02:05,924
+And the questions. End with a list of what I should ask my
+
+33
+00:02:05,924 --> 00:02:07,975
+broker, the lender, or the title company.
+
+34
+00:02:08,475 --> 00:02:12,481
+Look at that first line again. Don't calculate any dates. That's the most
+
+35
+00:02:12,481 --> 00:02:15,870
+important sentence in the prompt, and we'll come back to it.
+
+36
+00:02:16,770 --> 00:02:21,877
+Here's our first deal. Fourteen Alder Lane. The offer was accepted on Monday,
+
+37
+00:02:21,877 --> 00:02:25,806
+March first, and closing is planned for Wednesday, March thirty-first.
+
+38
+00:02:26,206 --> 00:02:31,045
+This is the example table. The deposit is due within three business days
+
+39
+00:02:31,045 --> 00:02:32,533
+of acceptance. Page two.
+
+40
+00:02:33,033 --> 00:02:39,251
+The inspection period ends ten days after acceptance. Page four. Loan approval, twenty-one
+
+41
+00:02:39,251 --> 00:02:41,643
+days after acceptance. Page five.
+
+42
+00:02:42,043 --> 00:02:45,764
+And the final walkthrough is one day before closing. Page seven.
+
+43
+00:02:46,164 --> 00:02:50,248
+Now, check the quotes. This takes two minutes, and it's the part people
+
+44
+00:02:50,248 --> 00:02:54,331
+skip. Put each row next to the page it came from. Same number?
+
+45
+00:02:54,331 --> 00:02:56,530
+Same kind of days? Same starting point?
+
+46
+00:02:57,030 --> 00:03:01,493
+If the contract says, ten days, and doesn't say which kind, don't choose.
+
+47
+00:03:01,493 --> 00:03:05,956
+That goes on the question list. Contracts often define the word, day, somewhere
+
+48
+00:03:05,956 --> 00:03:07,330
+else, so ask where.
+
+49
+00:03:08,229 --> 00:03:13,532
+Here's the first mistake to watch for. An extra row. Appraisal, due in fourteen days.
+
+50
+00:03:14,032 --> 00:03:17,973
+It sounds normal. Lots of deals have an appraisal. But this contract text
+
+51
+00:03:17,973 --> 00:03:19,792
+doesn't give a date for it.
+
+52
+00:03:20,292 --> 00:03:24,249
+That's what a language model can do. It knows what contracts usually say,
+
+53
+00:03:24,249 --> 00:03:25,771
+and it fills the space.
+
+54
+00:03:26,271 --> 00:03:29,825
+The quote is your test. If a row has no quote, it isn't
+
+55
+00:03:29,825 --> 00:03:33,378
+a deadline. Delete it, or turn it into a question for the lender.
+
+56
+00:03:34,278 --> 00:03:38,483
+Step three. The sheet does the counting. Open a Google Sheet, with two
+
+57
+00:03:38,483 --> 00:03:40,747
+tabs. The first one is called, Dates.
+
+58
+00:03:41,146 --> 00:03:46,361
+It holds only the starting points. Accepted, March first. Closing, March thirty-first. And
+
+59
+00:03:46,361 --> 00:03:49,972
+in column D, the holidays you want to skip.
+
+60
+00:03:50,472 --> 00:03:54,687
+The second tab is, Deal. Each deadline gets one row. The task. What
+
+61
+00:03:54,687 --> 00:03:58,901
+it counts from. The number of days. And the word calendar, or business.
+
+62
+00:03:59,401 --> 00:04:04,086
+For anything before closing, use a negative number. The walkthrough is minus one.
+
+63
+00:04:04,586 --> 00:04:08,883
+Then come three formulas. The first one looks up the starting date. The
+
+64
+00:04:08,883 --> 00:04:14,173
+second one adds the days. If the row says business, it skips weekends, and your holidays.
+
+65
+00:04:14,673 --> 00:04:19,238
+The third one shows the status. Done, waiting, overdue, soon, or later. Soon
+
+66
+00:04:19,238 --> 00:04:20,994
+means the next three days.
+
+67
+00:04:21,494 --> 00:04:25,517
+If you see a number like forty-six thousand, nothing is broken. That's how
+
+68
+00:04:25,517 --> 00:04:29,850
+a sheet stores a date. Select the column, and format it as a date.
+
+69
+00:04:30,750 --> 00:04:36,120
+Let's read it. The deposit was due on Thursday, March fourth. The inspection
+
+70
+00:04:36,120 --> 00:04:40,663
+period ends on Thursday the eleventh. Loan approval, Monday the twenty-second.
+
+71
+00:04:41,062 --> 00:04:45,950
+Say today is March eighth. The deposit is done. The inspection says, soon.
+
+72
+00:04:45,950 --> 00:04:47,454
+Everything else can wait.
+
+73
+00:04:47,954 --> 00:04:52,301
+Now the useful part. The closing moves one week, to April seventh. Change
+
+74
+00:04:52,301 --> 00:04:54,307
+one cell, on the Dates tab.
+
+75
+00:04:54,807 --> 00:04:59,263
+The walkthrough moves with it, to April sixth. The inspection date doesn't move,
+
+76
+00:04:59,263 --> 00:05:04,749
+because it counts from acceptance. That's why the sheet needs to know where each clock starts.
+
+77
+00:05:05,649 --> 00:05:10,237
+The second mistake is about the word, business. It doesn't always mean the same thing.
+
+78
+00:05:10,737 --> 00:05:15,183
+Here's a real example. When a buyer has a mortgage, a form called
+
+79
+00:05:15,183 --> 00:05:19,970
+the Closing Disclosure usually has to arrive at least three business days before closing.
+
+80
+00:05:20,470 --> 00:05:25,689
+For that rule, the federal definition counts every day except Sundays and federal
+
+81
+00:05:25,689 --> 00:05:27,295
+holidays. So Saturday counts.
+
+82
+00:05:27,795 --> 00:05:32,720
+With a closing on Wednesday, March thirty-first, the last day is Saturday the
+
+83
+00:05:32,720 --> 00:05:36,887
+twenty-seventh. Our sheet skips Saturdays, so it says Friday the twenty-sixth.
+
+84
+00:05:37,387 --> 00:05:41,580
+Two honest answers, from the same words. That's why you shouldn't let an
+
+85
+00:05:41,580 --> 00:05:42,870
+AI pick one quietly.
+
+86
+00:05:43,370 --> 00:05:47,259
+Sending that form is the lender's job, not yours. So ask the lender
+
+87
+00:05:47,259 --> 00:05:51,147
+for the date, and write it in. Until you have it, the earlier
+
+88
+00:05:51,147 --> 00:05:52,643
+date is the safer reminder.
+
+89
+00:05:53,543 --> 00:05:58,628
+Now the second deal. Twenty-two Birch Court, a condo. It's a cash purchase,
+
+90
+00:05:58,628 --> 00:06:04,105
+so there's no loan. Accepted on Friday, March fifth. Closing on Friday the twenty-sixth.
+
+91
+00:06:04,605 --> 00:06:09,217
+We use the same prompt, and we get fewer rows. The deposit, two
+
+92
+00:06:09,217 --> 00:06:14,540
+business days after acceptance. That's Tuesday the ninth. And the walkthrough, one day before closing.
+
+93
+00:06:15,040 --> 00:06:19,406
+But there's a new kind of row. The buyer can review the homeowners
+
+94
+00:06:19,406 --> 00:06:22,093
+association papers, for five days after receiving them.
+
+95
+00:06:22,593 --> 00:06:28,406
+Five days after receiving them. Not after acceptance. And nobody has received anything yet.
+
+96
+00:06:28,906 --> 00:06:32,687
+A careless list would count from March fifth, and show the tenth. That's
+
+97
+00:06:32,687 --> 00:06:35,305
+a real date, for a clock that hasn't started.
+
+98
+00:06:35,805 --> 00:06:40,365
+In our sheet, you add one more starting point. Papers received. And you
+
+99
+00:06:40,365 --> 00:06:43,172
+leave the date empty. The deadline says, waiting.
+
+100
+00:06:43,672 --> 00:06:47,978
+That's not a hole in your list. It's a task. Ask when the papers will arrive.
+
+101
+00:06:48,478 --> 00:06:54,233
+They arrive on March tenth. You type that date, and the deadline appears. Monday, March fifteenth.
+
+102
+00:06:55,134 --> 00:06:59,711
+There's one more row that every deal should have, even if the contract
+
+103
+00:06:59,711 --> 00:07:02,879
+never mentions it. Confirm the wire instructions, by phone.
+
+104
+00:07:03,379 --> 00:07:08,322
+The Consumer Financial Protection Bureau describes how this scam works. Criminals get into
+
+105
+00:07:08,322 --> 00:07:13,264
+a real estate email account, and watch for a closing. Then they send
+
+106
+00:07:13,264 --> 00:07:18,586
+the buyer false instructions, and pretend to be the agent, or the settlement company.
+
+107
+00:07:19,086 --> 00:07:23,818
+Its advice is direct. Never follow wire instructions contained in an email. Confirm
+
+108
+00:07:23,818 --> 00:07:29,641
+them in person, or call a number you already had. Not the number in the message.
+
+109
+00:07:30,141 --> 00:07:33,359
+So put it on the list early, with a name next to it.
+
+110
+00:07:33,359 --> 00:07:36,081
+And tell your buyer before the busy week, not during it.
+
+111
+00:07:36,982 --> 00:07:39,874
+Before you trust the finished list, do five quick checks.
+
+112
+00:07:40,274 --> 00:07:42,983
+One. Every row has a page number, and a quote.
+
+113
+00:07:43,483 --> 00:07:47,526
+Two. Every row counts from a named date. Not from, about two weeks in.
+
+114
+00:07:48,026 --> 00:07:51,880
+Three. Pick one deadline, and count it by hand on a calendar. If
+
+115
+00:07:51,880 --> 00:07:55,439
+the sheet disagrees with you, find out why before you go on.
+
+116
+00:07:55,939 --> 00:08:00,206
+Four. Every row has one person's name. Everybody, means nobody.
+
+117
+00:08:00,706 --> 00:08:05,549
+And five. Send the list to your broker, or your transaction coordinator, and
+
+118
+00:08:05,549 --> 00:08:10,392
+ask one question. What's missing? They've seen problems that the contract doesn't show.
+
+119
+00:08:11,293 --> 00:08:15,391
+From then on, it's a small morning habit. Open the sheet. Look at
+
+120
+00:08:15,391 --> 00:08:17,598
+overdue, and soon. Make those calls first.
+
+121
+00:08:17,997 --> 00:08:22,200
+And when an amendment changes a date, don't edit the row from memory.
+
+122
+00:08:22,200 --> 00:08:25,434
+Read the amendment, change the number, and update the page.
+
+123
+00:08:26,334 --> 00:08:30,646
+Here's the method again. AI finds the deadlines, and quotes them. The sheet
+
+124
+00:08:30,646 --> 00:08:34,626
+counts the days. You check the page, and ask about the gaps.
+
+125
+00:08:35,126 --> 00:08:36,783
+Pause here to copy the prompt.
+
+126
+00:08:44,783 --> 00:08:46,655
+And here, to copy the formulas.
+
+127
+00:08:54,655 --> 00:08:58,423
+Next time, we'll look at AI virtual staging, and what you need to
+
+128
+00:08:58,423 --> 00:08:59,582
+tell buyers about it.
+
+129
+00:09:00,082 --> 00:09:01,629
+Less desk. More doors.
+
