@@ -1,0 +1,504 @@
+1
+00:00:00,400 --> 00:00:04,709
+This room is empty. Add a sofa, a rug, and a lamp, and
+
+2
+00:00:04,709 --> 00:00:07,692
+it's easier to imagine living there. That's virtual staging.
+
+3
+00:00:08,092 --> 00:00:11,801
+But look again. The sofa isn't the only thing that changed. Can you
+
+4
+00:00:11,801 --> 00:00:12,942
+find the other four?
+
+5
+00:00:13,541 --> 00:00:17,701
+The window got wider. The heater disappeared. The crack in the wall is
+
+6
+00:00:17,701 --> 00:00:19,940
+gone. And the carpet turned into wood.
+
+7
+00:00:20,440 --> 00:00:24,392
+A buyer will notice all four, when they open the door. So today,
+
+8
+00:00:24,392 --> 00:00:28,951
+we'll stage the room, protect the house, and write exactly what to tell the buyer.
+
+9
+00:00:29,751 --> 00:00:34,677
+This is Doors Not Desks. One real estate task per video, finished with AI.
+
+10
+00:00:35,078 --> 00:00:40,016
+Quick note. The homes are fictional, and the rooms are drawings, not real
+
+11
+00:00:40,016 --> 00:00:44,954
+photos or real AI results. I'm an AI voice, and this isn't legal
+
+12
+00:00:44,954 --> 00:00:48,373
+advice. We checked the rules in December, twenty twenty-six.
+
+13
+00:00:49,173 --> 00:00:53,104
+Let's start with one simple test. Think about moving day. What leaves in
+
+14
+00:00:53,104 --> 00:00:55,825
+the seller's truck, and what stays with the house?
+
+15
+00:00:56,326 --> 00:00:59,865
+The sofa leaves. The rug, the lamp, and the plants leave too. You
+
+16
+00:00:59,865 --> 00:01:02,043
+can add those, and say that you did.
+
+17
+00:01:02,543 --> 00:01:06,301
+The walls stay. So do the windows, the floor, the heating, and the
+
+18
+00:01:06,301 --> 00:01:08,036
+view. And the damage stays too.
+
+19
+00:01:08,536 --> 00:01:12,856
+That's the whole idea. Stage what leaves. Never touch what stays. If you
+
+20
+00:01:12,856 --> 00:01:15,846
+remember one sentence from this video, keep that one.
+
+21
+00:01:16,746 --> 00:01:21,186
+Now the rules, because they've changed quickly. There isn't one simple rule for
+
+22
+00:01:21,186 --> 00:01:25,625
+the whole country. It depends on your state, your MLS, and your broker.
+
+23
+00:01:26,025 --> 00:01:30,492
+California is a clear example. Since January, twenty twenty-six, agents who use a
+
+24
+00:01:30,492 --> 00:01:34,959
+digitally altered image to sell a home have to say so, on the
+
+25
+00:01:34,959 --> 00:01:39,771
+image or next to it. And they have to give access to the original.
+
+26
+00:01:40,271 --> 00:01:45,333
+And yes, furniture counts. Adding a sofa is an alteration there. Normal corrections,
+
+27
+00:01:45,333 --> 00:01:50,395
+like brightness, cropping, or white balance, usually don't count, if they don't change
+
+28
+00:01:50,395 --> 00:01:51,953
+how the property looks.
+
+29
+00:01:52,453 --> 00:01:57,937
+In twenty twenty-seven, California added a similar rule for home rentals. And in
+
+30
+00:01:57,937 --> 00:02:04,688
+Wisconsin, licensed agents have to disclose altered images that would give a false or misleading impression.
+
+31
+00:02:05,188 --> 00:02:09,364
+Your MLS can ask for more. One of them, in Minnesota, wants a
+
+32
+00:02:09,364 --> 00:02:13,219
+label, and at least one unaltered photo of every room you stage.
+
+33
+00:02:13,719 --> 00:02:17,625
+So here's a habit that covers a lot of ground. Say it on
+
+34
+00:02:17,625 --> 00:02:22,132
+the photo. Show the original beside it. And check your local rules before you publish.
+
+35
+00:02:23,032 --> 00:02:27,975
+First example. The living room at fourteen Alder Lane. It's empty, and it
+
+36
+00:02:27,975 --> 00:02:29,877
+measures fourteen feet by sixteen.
+
+37
+00:02:30,276 --> 00:02:34,377
+Step one. Save the original, before you do anything else. Give it a
+
+38
+00:02:34,377 --> 00:02:38,478
+clear name, like living room, original. You'll need it twice. Once to check
+
+39
+00:02:38,478 --> 00:02:41,002
+the result, and once to show the buyer.
+
+40
+00:02:41,502 --> 00:02:44,966
+And take the photo in good light, with the room as it really
+
+41
+00:02:44,966 --> 00:02:48,431
+is. If there's a crack, leave it in. We're going to stage the
+
+42
+00:02:48,431 --> 00:02:49,498
+room, not repair it.
+
+43
+00:02:49,997 --> 00:02:53,364
+Tell the seller what you plan to show, too. It's their home, and
+
+44
+00:02:53,364 --> 00:02:54,918
+buyers may ask them about it.
+
+45
+00:02:55,818 --> 00:02:59,193
+Step two. The prompt, for the image tool your office allows.
+
+46
+00:02:59,592 --> 00:03:03,197
+The job. Add furniture to this photo of an empty living room.
+
+47
+00:03:03,597 --> 00:03:07,369
+What to add. Only things a seller could carry out. A sofa, a
+
+48
+00:03:07,369 --> 00:03:09,691
+rug, a lamp, a plant, and one picture.
+
+49
+00:03:10,091 --> 00:03:15,104
+What to keep. Keep the walls, windows, doors, floor, ceiling, heating, fixtures, view,
+
+50
+00:03:15,104 --> 00:03:17,804
+and any damage, exactly as they are.
+
+51
+00:03:18,304 --> 00:03:22,448
+The scale. The room is fourteen by sixteen feet. The furniture has to
+
+52
+00:03:22,448 --> 00:03:24,043
+fit, with space to walk.
+
+53
+00:03:24,443 --> 00:03:29,063
+And the camera. Same angle, same crop, same light. Don't make the room look bigger.
+
+54
+00:03:29,563 --> 00:03:33,699
+That last one helps you, too. If the angle doesn't change, you can
+
+55
+00:03:33,699 --> 00:03:35,926
+compare the two photos, line by line.
+
+56
+00:03:36,826 --> 00:03:41,200
+Step three. Compare. This is the step that protects you, because an image
+
+57
+00:03:41,200 --> 00:03:44,901
+tool can redraw the whole picture, not only the empty floor.
+
+58
+00:03:45,300 --> 00:03:49,435
+Open both photos at the same size, and switch between them. Don't look
+
+59
+00:03:49,435 --> 00:03:51,661
+at the sofa. Look at everything else.
+
+60
+00:03:52,161 --> 00:03:57,503
+Use the same order every time. Windows and doors. Walls and ceiling. Floor.
+
+61
+00:03:57,503 --> 00:04:01,203
+Heating, outlets, and lights. And last, the view outside.
+
+62
+00:04:01,703 --> 00:04:05,754
+In our first version, that's how you catch it. The window is wider.
+
+63
+00:04:05,754 --> 00:04:10,117
+The heater is missing. The crack is gone. The floor is a different material.
+
+64
+00:04:10,617 --> 00:04:14,368
+You could ask an AI assistant to list the differences, and that's a
+
+65
+00:04:14,368 --> 00:04:18,983
+useful second pair of eyes. But it can miss one. So you do the final check.
+
+66
+00:04:19,483 --> 00:04:23,706
+If something that stays has changed, don't explain it in the caption. Throw
+
+67
+00:04:23,706 --> 00:04:27,930
+that version away, and try again. A label doesn't fix a missing crack.
+
+68
+00:04:28,829 --> 00:04:33,182
+Here's the version we can use. Same window. Same heater. Same crack. Same
+
+69
+00:04:33,182 --> 00:04:37,533
+carpet. The only new things are the ones that fit in the truck.
+
+70
+00:04:38,033 --> 00:04:41,734
+One more look, at the size of the furniture. A tiny sofa makes
+
+71
+00:04:41,734 --> 00:04:45,435
+a room look huge. Measure a real sofa, and ask if it would
+
+72
+00:04:45,435 --> 00:04:46,574
+fit on that wall.
+
+73
+00:04:47,074 --> 00:04:50,588
+And stage the room as what it is. If the listing calls it
+
+74
+00:04:50,588 --> 00:04:54,102
+an office, don't put a bed in it. Whether a room counts as
+
+75
+00:04:54,102 --> 00:04:57,617
+a bedroom can depend on local rules, and a photo with a bed
+
+76
+00:04:57,617 --> 00:04:58,969
+makes that claim for you.
+
+77
+00:04:59,869 --> 00:05:03,564
+Step four. Tell the buyer. In three places, with plain words.
+
+78
+00:05:03,964 --> 00:05:08,023
+On the photo itself, two words. Virtually staged. Put them where a phone
+
+79
+00:05:08,023 --> 00:05:09,584
+screen won't cut them off.
+
+80
+00:05:10,084 --> 00:05:14,296
+In the caption. Digitally altered. Furniture added. The original is the next photo.
+
+81
+00:05:14,296 --> 00:05:18,185
+If your ad needs a link to the original, put it here.
+
+82
+00:05:18,685 --> 00:05:23,603
+And in the remarks. Photo three is virtually staged. The furniture is digital,
+
+83
+00:05:23,603 --> 00:05:27,009
+and isn't included. Photo four shows the room today.
+
+84
+00:05:27,509 --> 00:05:31,218
+Then put the real photo right after the staged one. Not at the
+
+85
+00:05:31,218 --> 00:05:33,216
+end of the gallery, where nobody looks.
+
+86
+00:05:34,115 --> 00:05:38,713
+Second example, and it's harder. The kitchen at twenty-two Birch Court. This one
+
+87
+00:05:38,713 --> 00:05:43,310
+isn't empty. There are boxes on the counter, and the cabinets are old.
+
+88
+00:05:43,810 --> 00:05:47,685
+The first temptation is to ask the tool to remove the boxes. They
+
+89
+00:05:47,685 --> 00:05:50,069
+leave in the truck, so that sounds fine.
+
+90
+00:05:50,569 --> 00:05:54,412
+But what's behind them? The tool doesn't know. It has to invent that
+
+91
+00:05:54,412 --> 00:05:58,255
+piece of wall. Here, it paints a clean wall, and the real one
+
+92
+00:05:58,255 --> 00:05:59,437
+has a water stain.
+
+93
+00:05:59,937 --> 00:06:04,072
+So the better answer isn't digital at all. Move the boxes, and take
+
+94
+00:06:04,072 --> 00:06:07,887
+the photo again. It takes ten minutes, and nobody has to guess.
+
+95
+00:06:08,387 --> 00:06:14,427
+The second temptation is new cabinets. White doors, a new counter, a kitchen that doesn't exist.
+
+96
+00:06:14,927 --> 00:06:19,193
+An idea like that can help a buyer see the potential. But cabinets
+
+97
+00:06:19,193 --> 00:06:23,130
+stay with the house. So it isn't staging. It's a renovation concept.
+
+98
+00:06:23,630 --> 00:06:27,802
+If your MLS and your broker allow it, keep it apart from the
+
+99
+00:06:27,802 --> 00:06:31,973
+listing photos. Call it, concept, not the current kitchen. And show the real
+
+100
+00:06:31,973 --> 00:06:33,257
+kitchen next to it.
+
+101
+00:06:33,757 --> 00:06:37,105
+If they don't allow it, don't use it. You can still talk about
+
+102
+00:06:37,105 --> 00:06:40,197
+ideas during the visit, with the real kitchen in front of you.
+
+103
+00:06:41,096 --> 00:06:44,866
+There's one moment that people forget. The visit. A buyer who fell in
+
+104
+00:06:44,866 --> 00:06:48,346
+love with a photo is about to walk into an empty room.
+
+105
+00:06:48,846 --> 00:06:53,174
+So tell them the day before. Here's a message you can copy. Hi
+
+106
+00:06:53,174 --> 00:06:57,502
+Jordan. Before tomorrow's visit, a quick note. The living room is empty. The
+
+107
+00:06:57,502 --> 00:07:01,830
+furniture in photo three is digital. Photo four shows it as it is
+
+108
+00:07:01,830 --> 00:07:04,493
+today, with a small crack beside the window.
+
+109
+00:07:04,994 --> 00:07:08,757
+It's a short message. But now the crack is something you told them,
+
+110
+00:07:08,757 --> 00:07:09,915
+not something they caught.
+
+111
+00:07:10,415 --> 00:07:14,414
+And during the visit, keep the original photos on your phone. If a
+
+112
+00:07:14,414 --> 00:07:18,105
+buyer asks what was changed, you can show them in five seconds.
+
+113
+00:07:19,005 --> 00:07:21,098
+Before you publish, five quick checks.
+
+114
+00:07:21,497 --> 00:07:24,160
+One. Only things that leave in the truck were added.
+
+115
+00:07:24,560 --> 00:07:28,894
+Two. Everything that stays is the same in both photos. Damage included.
+
+116
+00:07:29,295 --> 00:07:32,139
+Three. The label is on the photo, and in the text.
+
+117
+00:07:32,538 --> 00:07:35,954
+Four. The original is right beside it, or one click away.
+
+118
+00:07:36,355 --> 00:07:40,148
+Five. Your state, your MLS, and your broker allow it. If you aren't
+
+119
+00:07:40,148 --> 00:07:42,774
+sure about one of them, ask before you upload.
+
+120
+00:07:43,675 --> 00:07:48,168
+Here's the method again. Stage what leaves. Never touch what stays. Compare the
+
+121
+00:07:48,168 --> 00:07:51,971
+two photos. And tell the buyer before they open the door.
+
+122
+00:07:52,471 --> 00:07:54,127
+Pause here to copy the prompt.
+
+123
+00:08:02,127 --> 00:08:04,341
+And here, to copy the words for the buyer.
+
+124
+00:08:12,341 --> 00:08:16,727
+Next time, we'll turn listing photos into a video tour, without showing a
+
+125
+00:08:16,727 --> 00:08:18,076
+room that doesn't exist.
+
+126
+00:08:18,576 --> 00:08:20,122
+Less desk. More doors.
+
