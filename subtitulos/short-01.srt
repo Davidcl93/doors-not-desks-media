@@ -1,0 +1,76 @@
+1
+00:00:00,150 --> 00:00:01,729
+This example listing sounds great.
+
+2
+00:00:01,729 --> 00:00:02,993
+But three claims in
+
+3
+00:00:02,993 --> 00:00:04,573
+it don't match the facts.
+
+4
+00:00:04,873 --> 00:00:05,600
+Brand-new roof.
+
+5
+00:00:05,600 --> 00:00:07,053
+The fact sheet says
+
+6
+00:00:07,053 --> 00:00:08,868
+it was replaced in 2023.
+
+7
+00:00:09,218 --> 00:00:10,760
+Steps from Maple Park.
+
+8
+00:00:10,760 --> 00:00:11,916
+It's 0.4 miles.
+
+9
+00:00:12,266 --> 00:00:13,294
+Top-rated schools.
+
+10
+00:00:13,294 --> 00:00:14,323
+Nobody checked.
+
+11
+00:00:14,823 --> 00:00:15,983
+The fix is one
+
+12
+00:00:15,983 --> 00:00:17,143
+line in your prompt.
+
+13
+00:00:17,143 --> 00:00:18,594
+Use only the facts below.
+
+14
+00:00:18,594 --> 00:00:20,335
+If something is missing, ask me.
+
+15
+00:00:20,684 --> 00:00:22,641
+Then ask the AI to list every
+
+16
+00:00:22,641 --> 00:00:24,598
+claim, and the fact it came from.
+
+17
+00:00:24,598 --> 00:00:25,717
+No fact, no claim.
+
+18
+00:00:26,216 --> 00:00:27,498
+The full prompt is in
+
+19
+00:00:27,498 --> 00:00:29,036
+our first video, on this channel.
+

@@ -1,0 +1,72 @@
+1
+00:00:00,150 --> 00:00:01,767
+Stop sending, just checking in.
+
+2
+00:00:01,767 --> 00:00:03,061
+It asks for something,
+
+3
+00:00:03,061 --> 00:00:04,355
+and gives nothing back.
+
+4
+00:00:04,655 --> 00:00:06,538
+Give each email one job instead.
+
+5
+00:00:06,887 --> 00:00:08,693
+Day one, answer the question.
+
+6
+00:00:08,693 --> 00:00:10,860
+Day three, bring the missing fact.
+
+7
+00:00:10,860 --> 00:00:13,027
+Day five, offer an easy choice.
+
+8
+00:00:13,027 --> 00:00:14,472
+Day seven, close politely.
+
+9
+00:00:14,971 --> 00:00:16,209
+And when AI writes
+
+10
+00:00:16,209 --> 00:00:17,757
+the drafts, add one rule.
+
+11
+00:00:17,757 --> 00:00:18,994
+If a fact is
+
+12
+00:00:18,994 --> 00:00:20,542
+missing, write, need, in brackets.
+
+13
+00:00:20,542 --> 00:00:21,161
+Don't guess.
+
+14
+00:00:21,510 --> 00:00:22,778
+That way you get a
+
+15
+00:00:22,778 --> 00:00:24,046
+gap you can fill, not
+
+16
+00:00:24,046 --> 00:00:25,314
+another buyer who doesn't exist.
+
+17
+00:00:25,814 --> 00:00:27,604
+The full prompt is in our
+
+18
+00:00:27,604 --> 00:00:29,395
+follow-up email video, on this channel.
+

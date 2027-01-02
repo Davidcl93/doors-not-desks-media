@@ -1,0 +1,84 @@
+1
+00:00:00,150 --> 00:00:02,019
+Why does this sheet say you
+
+2
+00:00:02,019 --> 00:00:04,199
+should have called Jordan in January, 1900?
+
+3
+00:00:04,500 --> 00:00:06,220
+Jordan is a new lead, so
+
+4
+00:00:06,220 --> 00:00:07,941
+the last contact date is blank.
+
+5
+00:00:07,941 --> 00:00:09,088
+And a spreadsheet treats
+
+6
+00:00:09,088 --> 00:00:10,522
+a blank date as zero.
+
+7
+00:00:10,872 --> 00:00:12,244
+Its calendar starts at
+
+8
+00:00:12,244 --> 00:00:13,616
+the end of 1899.
+
+9
+00:00:13,616 --> 00:00:14,987
+So Jordan looks overdue,
+
+10
+00:00:14,987 --> 00:00:16,702
+by more than a century.
+
+11
+00:00:17,202 --> 00:00:17,867
+The fix.
+
+12
+00:00:17,867 --> 00:00:19,199
+Tell the formula what
+
+13
+00:00:19,199 --> 00:00:20,531
+to do with blanks.
+
+14
+00:00:20,531 --> 00:00:21,197
+No name?
+
+15
+00:00:21,197 --> 00:00:21,863
+Show nothing.
+
+16
+00:00:21,863 --> 00:00:22,529
+No date?
+
+17
+00:00:22,529 --> 00:00:23,528
+Contact them today.
+
+18
+00:00:23,878 --> 00:00:25,688
+Now Jordan shows up as today,
+
+19
+00:00:25,688 --> 00:00:27,498
+and the empty rows stay empty.
+
+20
+00:00:27,998 --> 00:00:29,640
+We build the whole free CRM
+
+21
+00:00:29,640 --> 00:00:31,554
+in the full video, on this channel.
+
